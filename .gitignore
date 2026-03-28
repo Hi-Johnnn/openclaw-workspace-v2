@@ -1,0 +1,44 @@
+# OpenClaw internals
+.openclaw/
+
+# Environment and secrets
+.env
+*.env
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temp
+*_notion_export*.html
+*_notion_export*.json
+
+# Large media
+*.mp4
+*.mov
+*.zip
+*.tar
+*.gz
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Scripts temp data
+*result.json
+*_response.json
+*.csv
+bill_cache.json
+setup.env

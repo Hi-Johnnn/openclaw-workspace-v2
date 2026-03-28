@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.json
+!package.json
+bill_cache.json
+reconcile_result.json
+reconcile_result_updated.json
+notion_page.json
+notion_response.json
+notion_july.json
+*.csv
+.DS_Store
